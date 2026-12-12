@@ -16,7 +16,7 @@ If you're here for something specific, use the index below.
 
 ### 1. The Build Chronicle
 
-The full story in order. The brief that started it, how the work was organised, the five stages of the first version, the questions that made one HTML file stop being enough, the design interview for the second version, and what the final review caught. It covers what happened, not how the system works (Page 2) or how to repeat it (Pages 3 and 4).
+The full story in order. The brief that started it, how the work was organised, the five stages of the first version, the questions that made one HTML file stop being enough, the design interview for the second version, what the final review caught, and the third pass, which gave the app a new layout without touching its colours, its data or its security. It covers what happened, not how the system works (Page 2) or how to repeat it (Pages 3 and 4).
 
 **Read this if:** you want to understand the decisions and the turning points.
 
@@ -34,7 +34,7 @@ A step-by-step guide to running your own copy for ₹0, written for someone who 
 
 ### 4. The Method
 
-The workflow behind the build: a product document, a staged task list, one chat per stage, and a written hand-off between chats. Includes the prompt templates, so you can use the same approach for a different personal tool.
+The workflow behind the build: a product document, a staged task list, one chat per stage, and a written hand-off between chats. Includes the prompt templates, so you can use the same approach for a different personal tool, and how it adapts to redesigning something that is already in daily use.
 
 **Read this if:** you want to build something of your own with AI and want the process, not just the result.
 
