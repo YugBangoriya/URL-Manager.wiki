@@ -16,7 +16,7 @@ If you're here for something specific, use the index below.
 
 ### 1. The Build Chronicle
 
-The full story in order. The brief that started it, how the work was organised, the five stages of the first version, the questions that made one HTML file stop being enough, the design interview for the second version, what the final review caught, and the third pass, which gave the app a new layout without touching its colours, its data or its security. It covers what happened, not how the system works (Page 2) or how to repeat it (Pages 3 and 4).
+The full story in order. The brief that started it, how the work was organised, the five stages of the first version, the questions that made one HTML file stop being enough, the design interview for the second version, what the final review caught, the third pass, which gave the app a new layout without touching its colours, its data or its security, and the fourth, which added moving cards, notepads and a few refinements with one small database addition. It covers what happened, not how the system works (Page 2) or how to repeat it (Pages 3 and 4).
 
 **Read this if:** you want to understand the decisions and the turning points.
 
